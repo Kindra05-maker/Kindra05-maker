@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I'm Alfredo Chikambi 👋
 
-<!--
-**Kindra05-maker/Kindra05-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring technical writer from Harare, Zimbabwe.
+Learning GitHub and open source.
 
-Here are some ideas to get you started:
+🌱 Currently learning:
+- Technical Writing
+- GitHub / Pull Requests
+- Documentation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 My project:
+Daily Diabetics Morning Fitness - sends morning exercises and a special diet for the day to people with high glucose and diabetes, at 5:30 AM. Free. For fitness information only, not medical advice.
+
+📝 My work so far:
+- README for Daily Diabetics Morning Fitness
+- How-To Guide: Set Up Your Morning Routine in 5 Minutes
+- First Pull Request: first-contributions #1
+
+📫 How to reach me:
+- GitHub: @Kindra05-maker
+
+I am a fast learner. If I don't understand, I ask and I try again until it works.
