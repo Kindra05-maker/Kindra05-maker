@@ -14,7 +14,7 @@ Daily Diabetics Morning Fitness - sends morning exercises and a special diet for
 📝 My work so far:
 - README for Daily Diabetics Morning Fitness
 - How-To Guide: Set Up Your Morning Routine in 5 Minutes
-- First Pull Request: first-contributions #1
+- First Pull Request: first-contributions #1-Merged
 
 📫 How to reach me:
 - GitHub: @Kindra05-maker
